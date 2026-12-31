@@ -1,0 +1,27 @@
+{
+    "name": "authzerodotdev/authzero",
+    "description": "Check tokens and webhooks from AuthZero, get tokens for services, and ask for access decisions",
+    "type": "library",
+    "license": "Apache-2.0",
+    "homepage": "https://developers.authzero.dev/sdks",
+    "support": {
+        "email": "isroil@authzero.dev",
+        "source": "https://github.com/authzerodotdev/authzero-php"
+    },
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-sodium": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "AuthZero\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
